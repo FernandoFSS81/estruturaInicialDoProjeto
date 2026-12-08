@@ -1,5 +1,22 @@
-h1{
-  margin: 0px;
+/* position: "top" só move o elemento quando position não é static.
+   z-index decide quem fica por cima quando dois elementos se sobrepõem:
+   o de z-index maior vence. */
+h1 {
+  margin: 0;
   padding: 10px;
   background: lightblue;
+}
+
+.index1 {
+  position: relative;
+  top: 30px;
+  z-index: 2;
+  background: lightgreen;
+}
+
+.index2 {
+  position: relative;
+  top: -30px;
+  z-index: 1;
+  background: lightcoral;
 }

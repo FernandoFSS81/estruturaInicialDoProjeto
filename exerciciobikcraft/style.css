@@ -1,11 +1,12 @@
+/* Página da Bikcraft: grid de 2 colunas, menu em flexbox e
+   pseudo-elemento ::before como detalhe vermelho na introdução. */
 body {
   font-family: Arial, Helvetica, sans-serif;
-  margin: 0;
+  margin: 60px 0 0;
   background: #f7f7f7;
   display: grid;
   gap: 60px;
   justify-items: center;
-  margin-top: 60px;
 }
 
 img {
@@ -48,15 +49,15 @@ p {
 .menu a {
   display: block;
   background: #ffffff;
-  padding: 1rem 2rem;   
+  padding: 1rem 2rem;
   border-radius: 4px;
   color: #000000;
   text-transform: uppercase;
   border: 2px solid transparent;
 }
 
-.menu a:hover {         
-  border: 2px solid #ee2211;
+.menu a:hover {
+  border-color: #ee2211;
 }
 
 .conteudo {
@@ -79,8 +80,9 @@ p {
   font-size: 2rem;
 }
 
-.introducao::before { 
-  content: ""; /* corrigido: pseudo-elemento precisa de 'content' */
+/* ::before só aparece se tiver "content", mesmo que vazio. */
+.introducao::before {
+  content: "";
   width: 60px;
   height: 4px;
   background: #ee2211;
@@ -104,10 +106,9 @@ p {
 .subtitulo {
   font-size: 4rem;
   text-transform: uppercase;
-  color: rgba(0, 0, 0, 0.2);   
+  color: rgba(0, 0, 0, 0.2);
   padding: 40px;
   align-self: center;
-  background-image: url("./img/onda.svg");
 }
 
 .vantagens {
@@ -120,14 +121,49 @@ p {
   grid-template-columns: auto 1fr;
   gap: 10px 20px;
   padding: 20px;
-  border-left: solid transparent;
+  /* Borda invisível que só ganha cor no hover, sem empurrar o conteúdo. */
+  border-left: 4px solid transparent;
 }
- 
-.vantagens-item:nth-child(odd){
+
+.vantagens-item:nth-child(odd) {
   background: #f7f7f7;
-
 }
 
-.vantagens-item:hover{
+.vantagens-item:hover {
   border-color: #e21;
+}
+
+.rodape {
+  background: #fff;
+  width: 100%;
+  padding: 40px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Em telas pequenas, as 2 colunas viram 1 só e o detalhe vermelho some,
+   porque ele ficaria fora da tela. */
+@media (max-width: 700px) {
+  body {
+    gap: 30px;
+    margin-top: 30px;
+  }
+
+  .conteudo {
+    grid-template-columns: 1fr;
+  }
+
+  .introducao {
+    text-align: left;
+    justify-items: start;
+  }
+
+  .introducao::before {
+    display: none;
+  }
+
+  .subtitulo {
+    font-size: 2.5rem;
+    text-align: center;
+  }
 }

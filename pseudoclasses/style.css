@@ -1,5 +1,7 @@
-a
-{
+/* Pseudo-classes: o estilo muda conforme o estado do link.
+   :hover = mouse por cima | :focus = selecionado pelo teclado (Tab)
+   :active = enquanto está sendo clicado. */
+a {
   display: inline-block;
   padding: 1rem 2rem;
   font-size: 1.5rem;
@@ -7,17 +9,19 @@ a
   background: #caf;
   color: #217;
 }
-a:hover{
-  font-size: 3rem ;
+
+a:hover {
+  font-size: 3rem;
   background: #adf;
   color: #147;
-
 }
-a:focus{
+
+a:focus {
   background: #cfa;
   color: #371;
 }
-:active{
+
+a:active {
   background: #ffa;
   color: #761;
 }

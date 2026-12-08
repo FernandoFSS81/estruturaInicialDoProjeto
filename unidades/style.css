@@ -1,19 +1,22 @@
+/* Unidades: px é fixo (24px é sempre 24px) e rem é relativo ao
+   tamanho da fonte do <html> (1.5rem = 1,5x a fonte raiz).
+   Por isso o rem acompanha a configuração de fonte do usuário. */
 a {
   text-decoration: none;
   color: white;
   background: darkblue;
   display: inline-block;
 }
+
 p {
   background: lightblue;
 }
+
 .px {
   font-size: 24px;
   padding: 16px 32px;
 }
 
-html {
-}
 .rem {
   font-size: 1.5rem;
   padding: 1rem 2rem;

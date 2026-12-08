@@ -1,0 +1,49 @@
+/* Responsivo: o grid tem 2 colunas no computador e vira 1 coluna
+   no celular, usando @media. Diminua a largura da janela para testar.
+   Sem a meta viewport do HTML, o celular mostraria a página "afastada". */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 40px;
+}
+
+h1 {
+  text-align: center;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+.comprar {
+  background: #a8f;
+  color: #103;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.item {
+  background: #f7f7f7;
+  border: 1px solid #e7e7e7;
+  padding: 20px;
+  border-radius: 4px;
+  display: grid;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+  body {
+    margin: 20px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

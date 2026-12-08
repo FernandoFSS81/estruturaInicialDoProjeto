@@ -1,0 +1,23 @@
+/* O arquivo estava vazio: agora as classes usadas no HTML têm estilo.
+   A ideia do exercício é separar título, subtítulo e parágrafo por classes,
+   em vez de estilizar h1, h2 e p diretamente. */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 40px;
+}
+
+.titulo {
+  font-size: 2rem;
+  margin: 0 0 10px;
+}
+
+.subtitulo {
+  font-size: 1.5rem;
+  margin: 30px 0 10px;
+}
+
+.paragrafo {
+  font-size: 1.125rem;
+  line-height: 1.5;
+  margin: 0;
+}

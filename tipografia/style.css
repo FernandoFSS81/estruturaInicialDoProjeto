@@ -1,5 +1,6 @@
-p
-{
+/* Tipografia: fonte, peso, estilo, altura de linha e espaçamento.
+   Cada propriedade abaixo muda um aspecto do mesmo parágrafo. */
+p {
   font-size: 2rem;
   font-family: Georgia, 'Times New Roman', Times, serif;
   font-weight: bold;
